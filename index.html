@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayCare SaaS | Hotel Booking System</title>
+    <meta name="description" content="StayCare SaaS - multi-tenant hotel booking, check-in, housekeeping and billing platform.">
+    <!-- StyleX: atomic CSS engine (loaded as a stylesheet from the CDN) -->
+    <link rel="stylesheet" href="https://unpkg.com/stylx@0.0.1/dist/stylx.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============ PUBLIC NAVBAR ============ -->
+    <nav class="navbar" id="public-nav">
+        <a href="#home" class="logo" data-route="home">StayCare<span>SaaS</span></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="nav-links">&#9776;</button>
+        <div class="nav-links" id="nav-links">
+            <a href="#home" data-route="home">Home</a>
+            <a href="#features" data-route="features">Features</a>
+            <a href="#services" data-route="services">Services</a>
+            <a href="#about" data-route="about">About</a>
+            <a href="#contact" data-route="contact">Contact</a>
+            <button class="btn btn-outline btn-sm" data-route="login">Login</button>
+            <button class="btn btn-primary btn-sm" data-route="signup">Sign Up</button>
+        </div>
+    </nav>
+
+    <!-- ============ PUBLIC PAGES ============ -->
+    <main id="public-view">
+
+        <!-- HOME -->
+        <section id="page-home" class="page-section">
+            <div class="hero">
+                <span class="badge">Trusted by independent hotels</span>
+                <h1>Run Your Hotel <span>From One Dashboard</span></h1>
+                <p>Rooms, online bookings, check-in and check-out, housekeeping and billing, all in one secure cloud platform built for hotels of any size.</p>
+                <div class="hero-btns">
+                    <button class="btn btn-primary btn-lg" data-route="signup">Start Free Trial</button>
+                    <button class="btn btn-outline btn-lg" data-route="features">See Features</button>
+                </div>
+            </div>
+            <div class="container">
+                <h2 class="section-title">Why Hotels Love Us</h2>
+                <div class="grid">
+                    <div class="card"><div class="card-icon">💸</div><h3>Simple Pricing</h3><p>One flat plan of PKR 6,000 per month. No hidden fees, cancel anytime.</p></div>
+                    <div class="card"><div class="card-icon">🔒</div><h3>Private by Design</h3><p>Every hotel's data is isolated by tenant and checked on every request.</p></div>
+                    <div class="card"><div class="card-icon">⚡</div><h3>No Double Bookings</h3><p>The database itself refuses to book the same room for overlapping nights.</p></div>
+                </div>
+            </div>
+            <div class="container">
+                <h2 class="section-title">Pricing</h2>
+                <div class="pricing-card card">
+                    <h3>Pro Plan</h3>
+                    <p class="price">PKR <span>6,000</span><small> / month</small></p>
+                    <ul class="checklist">
+                        <li>Unlimited rooms</li>
+                        <li>Reception, housekeeping and guest portals</li>
+                        <li>Printable reports and bills</li>
+                        <li>JazzCash, EasyPaisa, card or bank transfer</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block" data-route="signup">Sign Up Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section id="page-features" class="page-section hidden">
+            <div class="container">
+                <h2 class="section-title">Core Features</h2>
+                <div class="grid">
+                    <div class="card"><div class="card-icon">🛏️</div><h3>Room Management</h3><p>Add rooms, set bed types, occupancy and nightly prices.</p></div>
+                    <div class="card"><div class="card-icon">🗓️</div><h3>Online Booking</h3><p>Guests book online. Overlapping nights are blocked automatically.</p></div>
+                    <div class="card"><div class="card-icon">🛎️</div><h3>Housekeeping</h3><p>Service tickets reach housekeeping instantly with live status.</p></div>
+                    <div class="card"><div class="card-icon">📋</div><h3>Billing</h3><p>Room charges, extras and payments combined into one printable bill.</p></div>
+                    <div class="card"><div class="card-icon">🎛️</div><h3>Super Admin</h3><p>Manage tenants, plans and approve bank transfer payments.</p></div>
+                    <div class="card"><div class="card-icon">🔐</div><h3>Role-Based Access</h3><p>Receptionist, housekeeping, guest and super admin each see only their screens.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="page-services" class="page-section hidden">
+            <div class="container">
+                <h2 class="section-title">Services</h2>
+                <div class="grid two-col">
+                    <div class="card dark">
+                        <h3>🛠️ Technology Stack</h3>
+                        <p>Python Django backend, PostgreSQL database, AJAX (Fetch + JSON) for instant updates, and StyleX for clean styling.</p>
+                    </div>
+                    <div class="card dark">
+                        <h3>🏨 Multi-Tenant Architecture</h3>
+                        <p>Every table carries a tenant_id. Every request is checked so one hotel can never see another hotel's data.</p>
+                    </div>
+                    <div class="card dark">
+                        <h3>💳 Payments</h3>
+                        <p>Pay with JazzCash, EasyPaisa, debit/credit card, or bank transfer approved by our super admin.</p>
+                    </div>
+                    <div class="card dark">
+                        <h3>📊 Reports</h3>
+                        <p>Dashboards with totals and printable reports for rooms, bookings, services and payments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="page-about" class="page-section hidden">
+            <div class="container center">
+                <h2 class="section-title">About StayCare SaaS</h2>
+                <div class="card narrow">
+                    <p class="lead">We help local hotels move from paper registers and spreadsheets to a modern, reliable system. Our goal is a fair monthly price, strong security and software that receptionists and housekeeping staff can learn in an afternoon.</p>
+                    <button class="btn btn-primary" data-route="contact">Talk To Us</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="page-contact" class="page-section hidden">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="card narrow">
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-subject">Subject</label>
+                            <select id="contact-subject" class="form-control">
+                                <option value="trial">Free Trial</option>
+                                <option value="pricing">Pricing Details</option>
+                                <option value="support">Technical Support</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-msg">Message</label>
+                            <textarea id="contact-msg" class="form-control" rows="4" placeholder="Tell us about your hotel..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- AUTH: LOGIN / SIGNUP (one section, mode switched by app.js) -->
+        <section id="page-login" class="page-section hidden">
+            <div class="container">
+                <div class="card auth-card">
+                    <h2 id="auth-title">Login</h2>
+                    <p class="muted" id="auth-subtitle">Sign in to your hotel account</p>
+                    <form id="auth-form" novalidate>
+                        <div class="form-group hidden" id="field-hotel">
+                            <label class="form-label" for="auth-hotel">Hotel Name</label>
+                            <input type="text" id="auth-hotel" class="form-control" placeholder="e.g. The Grand Plaza">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="auth-email">Email</label>
+                            <input type="email" id="auth-email" class="form-control" placeholder="you@hotel.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="auth-password">Password</label>
+                            <input type="password" id="auth-password" class="form-control" placeholder="At least 6 characters" required>
+                        </div>
+                        <div class="form-group" id="field-role">
+                            <label class="form-label" for="auth-role">Login As</label>
+                            <select id="auth-role" class="form-control">
+                                <option value="receptionist">Receptionist</option>
+                                <option value="housekeeping">Housekeeping</option>
+                                <option value="guest">Guest</option>
+                                <option value="super_admin">Super Admin</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="auth-submit">Login</button>
+                    </form>
+                    <p class="switch-text" id="auth-switch"></p>
+                    <div class="demo-box">
+                        <strong>Demo accounts</strong><br>
+                        Receptionist: reception@grandplaza.com / 123456<br>
+                        Housekeeping: hk@grandplaza.com / 123456<br>
+                        Guest: guest@mail.com / 123456<br>
+                        Super Admin: admin@staycare.com / admin123
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUBSCRIPTION REQUIRED (shown when a tenant is unpaid or expired) -->
+        <section id="page-subscription" class="page-section hidden">
+            <div class="container center">
+                <div class="card narrow">
+                    <h2>Subscription Required</h2>
+                    <p class="lead">Your hotel account is waiting for payment or has expired. Pay PKR 6,000 for one month to unlock your dashboard.</p>
+                    <p class="muted">Pay online with JazzCash, EasyPaisa or card, or send a bank transfer. Bank transfers are activated after our team approves them.</p>
+                    <div class="hero-btns" style="margin-top:1.5rem">
+                        <button class="btn btn-primary" data-route="contact">Contact Billing</button>
+                        <button class="btn btn-outline" data-route="login">Back to Login</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ APP SHELL (after login) ============ -->
+    <div id="app-shell" class="hidden">
+        <aside class="sidebar" id="sidebar">
+            <div class="logo side-logo">StayCare<span>SaaS</span></div>
+            <p class="side-user" id="side-user"></p>
+            <nav id="side-menu" aria-label="Main menu"></nav>
+            <button class="btn btn-outline btn-block side-logout" id="logout-btn">Logout</button>
+        </aside>
+        <main class="app-main" id="app-main"></main>
+    </div>
+
+    <!-- Print-only bill area (hidden on screen, shown when printing) -->
+    <div id="print-area" class="panel" aria-hidden="true"></div>
+
+    <!-- ============ GENERIC MODAL (CRUD forms) ============ -->
+    <div id="modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 id="modal-title">Form</h2>
+                <button class="close-btn" id="modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="modal-form" novalidate>
+                <div id="modal-fields"></div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" id="modal-cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="modal-save">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============ TOAST (live region for screen readers) ============ -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <footer class="footer" id="site-footer">
+        <div class="logo">StayCare<span>SaaS</span></div>
+        <p>© 2026 StayCare SaaS | Hotel Booking Platform | All prices in PKR</p>
+    </footer>
+
+    <!-- Scripts: API client first, then the app -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
